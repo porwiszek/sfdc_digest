@@ -20,6 +20,11 @@ It reads the Setup Audit Trail, read-only, and writes a digest:
 Everything stays on your computer. The digest is built by fixed rules; no data is
 sent to any service and no AI model is used.
 
+sfdigest is published by [Alchemy Consulting](https://alchemyconsulting.cloud), who
+offer Salesforce security assessments. The HTML digest ends with a list of what it does
+not check and one line about that offer, with a link. Nothing else is promotional, and
+nothing is sent to us.
+
 ## Use
 
 You need Python 3.12+, [uv](https://docs.astral.sh/uv/) and the Salesforce CLI (`sf`).
@@ -77,6 +82,11 @@ Setup Audit Trail. The tool only runs SELECT queries.
   (`org-max-query-limit`). The digest then says the trail was not collected instead of
   showing a partial list; use fewer days or raise the limit.
 
+
+## Security
+
+To report a security problem, see [SECURITY.md](SECURITY.md). Please don't open a
+public issue for it.
 
 ## License
 
